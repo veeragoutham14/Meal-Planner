@@ -37,7 +37,7 @@
 
         <div class="search-results">
             {% for recipe in recipes %}
-                <a class="card" href="{{ url_for('main.recipe_details', recipe_id=recipe.id) }}">
+                <a class="card" href="{{ url_for('browse.recipe_details', recipe_id=recipe.id) }}">
                     <img src="{{ recipe.image }}" alt="{{ recipe.title }}"
                          style="max-width: 100px; max-height: 100px;">
                     {{ recipe.title }}
